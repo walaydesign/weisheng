@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>威勝運彩分析網</title>
+    <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./public/css/bootstrap/bootstrap.css" />
+    <link rel="stylesheet" href="./public/css/aos/aos.css" />
+    <link rel="stylesheet" href="./public/css/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./public/css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div
+        class="header_right d-flex align-items-center justify-content-xl-start justify-content-between gap-4"
+      >
+        <a href="./index.html" class="header_logo"
+          ><img src="./public/img/logo.svg" alt=""
+        /></a>
+        <a
+          class="header_line"
+          data-bs-toggle="modal"
+          data-bs-target="#modal-qrcode"
+        >
+          <div class="header_line_icon">
+            <img src="./public/img/line.svg" alt="" />
+          </div>
+          <span class="header_line_text">註冊會員送場次</span>
+        </a>
+      </div>
+      <div class="d-flex align-items-center">
+        <nav class="header_nav">
+          <ul>
+            <li class="d-xl-none">
+              <a href="./index.html" class="header_nav_item">
+                <svg
+                  class="header_icon"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <g clip-path="url(#clip0_48_3975)">
+                    <path
+                      d="M19.9797 12.9364C19.5844 12.9364 19.264 13.2569 19.264 13.6522V20.9157H4.73671V13.6522C4.73671 13.2569 4.41633 12.9364 4.02094 12.9364C3.62555 12.9364 3.30518 13.2569 3.30518 13.6522V21.6314C3.30518 22.0267 3.62555 22.3472 4.02094 22.3472H19.9797C20.3751 22.3472 20.6955 22.0267 20.6955 21.6314V13.6522C20.6955 13.2569 20.375 12.9364 19.9797 12.9364Z"
+                      fill="#CBD7E4"
+                    />
+                    <path
+                      d="M23.7903 13.1461L12.5054 1.86244C12.2259 1.58291 11.7727 1.58301 11.4932 1.86244L0.209648 13.1461C-0.0698826 13.4256 -0.0698826 13.8788 0.209648 14.1582C0.349461 14.298 0.532697 14.3679 0.715837 14.3679C0.899073 14.3679 1.08221 14.2981 1.22203 14.1582L11.9995 3.38073L22.7782 14.1582C23.0576 14.4378 23.5109 14.4377 23.7905 14.1581C24.0698 13.8787 24.0698 13.4255 23.7903 13.1461Z"
+                      fill="#CBD7E4"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_48_3975">
+                      <rect width="24" height="24" fill="white" />
+                    </clipPath>
+                  </defs>
+                </svg>
+
+                <span class="header_nav_text">首頁</span>
+              </a>
+            </li>
+            <li>
+              <a href="./news.html" class="header_nav_item">
+                <svg
+                  class="header_icon"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <g clip-path="url(#clip0_48_3981)">
+                    <path
+                      d="M19.9999 12.0584H8.79992C8.01912 12.0608 8.01272 13.2552 8.79992 13.2584H19.9999C20.7807 13.256 20.7871 12.0616 19.9999 12.0584Z"
+                      fill="#CBD7E4"
+                    />
+                    <path
+                      d="M19.5368 4.3432H16.068C15.4808 4.344 15.0056 4.8192 15.0048 5.4064V8.3112C15.0064 8.8976 15.4816 9.3728 16.068 9.3744H19.5368C20.1232 9.3728 20.5984 8.8976 20.6 8.3112V5.4064C20.5992 4.8192 20.124 4.344 19.5368 4.3432ZM19.4 8.1744H16.2048V5.5432H19.4V8.1744Z"
+                      fill="#CBD7E4"
+                    />
+                    <path
+                      d="M9.33915 9.10564H12.924C13.708 9.10244 13.7096 7.90884 12.924 7.90564H9.33915C8.55595 7.90884 8.55355 9.10244 9.33915 9.10564Z"
+                      fill="#CBD7E4"
+                    />
+                    <path
+                      d="M9.33915 5.812H12.924C13.708 5.8088 13.7096 4.6152 12.924 4.612H9.33915C8.55595 4.6152 8.55355 5.8088 9.33915 5.812Z"
+                      fill="#CBD7E4"
+                    />
+                    <path
+                      d="M19.9999 18.4584H8.79992C8.01912 18.4608 8.01272 19.6552 8.79992 19.6584H19.9999C20.7807 19.656 20.7871 18.4616 19.9999 18.4584Z"
+                      fill="#CBD7E4"
+                    />
+                    <path
+                      d="M19.9999 15.2584H8.79992C8.01912 15.2608 8.01272 16.4552 8.79992 16.4584H19.9999C20.7807 16.456 20.7871 15.2616 19.9999 15.2584Z"
+                      fill="#CBD7E4"
+                    />
+                    <path
+                      d="M20 0.200012H8.79995C6.70235 0.202412 5.00235 1.90241 4.99995 4.00001V20.8C4.94315 23.1696 1.45915 23.1768 1.39995 20.8V16.4C1.40075 15.1856 2.38555 14.2008 3.59995 14.2C3.93115 14.2 4.19995 13.9312 4.19995 13.6C4.19995 13.2688 3.93115 13 3.59995 13C1.72315 13.0016 0.201551 14.5232 0.199951 16.4V20.8C0.207951 22.4536 1.54635 23.792 3.19995 23.8H20.8C22.4536 23.792 23.792 22.4536 23.8 20.8V4.00001C23.7976 1.90241 22.0976 0.202412 20 0.200012ZM22.6 20.8C22.5936 21.7912 21.7912 22.5936 20.8 22.6H5.59275C5.98475 22.0816 6.19835 21.4496 6.19995 20.8V4.00001C6.20155 2.56481 7.36475 1.40161 8.79995 1.40001H20C21.4352 1.40161 22.5984 2.56481 22.6 4.00001V20.8Z"
+                      fill="#CBD7E4"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_48_3981">
+                      <rect width="24" height="24" fill="white" />
+                    </clipPath>
+                  </defs>
+                </svg>
+                <span class="header_nav_text">新聞</span>
+              </a>
+            </li>
+            <li>
+              <a href="./buy.html" class="header_nav_item">
+                <svg
+                  class="header_icon"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <g clip-path="url(#clip0_48_3992)">
+                    <path
+                      d="M6.8 12.5525V13.6051C6.8 13.9183 6.54655 14.1717 6.23333 14.1717C5.92011 14.1717 5.66667 13.9183 5.66667 13.6051V12.5525C5.66667 12.2393 5.92011 11.9859 6.23333 11.9859C6.54655 11.9859 6.8 12.2393 6.8 12.5525ZM6.23333 15.1435C5.92011 15.1435 5.66667 15.3969 5.66667 15.7102V16.7627C5.66667 17.0759 5.92011 17.3294 6.23333 17.3294C6.54655 17.3294 6.8 17.0759 6.8 16.7627V15.7102C6.8 15.3969 6.54655 15.1435 6.23333 15.1435ZM6.23333 5.67174C5.92011 5.67174 5.66667 5.92519 5.66667 6.23841V7.29095C5.66667 7.60417 5.92011 7.85761 6.23333 7.85761C6.54655 7.85761 6.8 7.60417 6.8 7.29095V6.23841C6.8 5.92519 6.54655 5.67174 6.23333 5.67174ZM6.23333 8.82936C5.92011 8.82936 5.66667 9.0828 5.66667 9.39602V10.4475C5.66667 10.7607 5.92011 11.0141 6.23333 11.0141C6.54655 11.0141 6.8 10.7607 6.8 10.4475V9.39602C6.8 9.0828 6.54655 8.82936 6.23333 8.82936ZM17.5667 7.53333H9.63333C9.32011 7.53333 9.06667 7.78678 9.06667 8.1C9.06667 8.41322 9.32011 8.66667 9.63333 8.66667H17.5667C17.8799 8.66667 18.1333 8.41322 18.1333 8.1C18.1333 7.78678 17.8799 7.53333 17.5667 7.53333ZM17.5667 14.3333H9.63333C9.32011 14.3333 9.06667 14.5868 9.06667 14.9C9.06667 15.2132 9.32011 15.4667 9.63333 15.4667H17.5667C17.8799 15.4667 18.1333 15.2132 18.1333 14.9C18.1333 14.5868 17.8799 14.3333 17.5667 14.3333ZM17.5667 10.9333H9.63333C9.32011 10.9333 9.06667 11.1868 9.06667 11.5C9.06667 11.8132 9.32011 12.0667 9.63333 12.0667H17.5667C17.8799 12.0667 18.1333 11.8132 18.1333 11.5C18.1333 11.1868 17.8799 10.9333 17.5667 10.9333ZM21.5333 11.5C21.5333 12.4374 22.2959 13.2 23.2333 13.2C23.5466 13.2 23.8 13.4534 23.8 13.7667V18.3C23.8 19.2374 23.0374 20 22.1 20H1.7C0.762563 20 0 19.2374 0 18.3V13.7667C0 13.4534 0.253447 13.2 0.566667 13.2C1.5041 13.2 2.26667 12.4374 2.26667 11.5C2.26667 10.5626 1.5041 9.8 0.566667 9.8C0.253447 9.8 0 9.54655 0 9.23333V4.7C0 3.76256 0.762563 3 1.7 3H22.1C23.0374 3 23.8 3.76256 23.8 4.7V9.23333C23.8 9.54655 23.5466 9.8 23.2333 9.8C22.2959 9.8 21.5333 10.5626 21.5333 11.5ZM20.4 11.5C20.4 10.132 21.3751 8.98653 22.6667 8.72311V4.7C22.6667 4.38789 22.4127 4.13333 22.1 4.13333H6.8C6.8 4.44655 6.54655 4.7 6.23333 4.7C5.92011 4.7 5.66667 4.44655 5.66667 4.13333H1.7C1.38734 4.13333 1.13333 4.38789 1.13333 4.7V8.72311C2.42494 8.98652 3.4 10.132 3.4 11.5C3.4 12.868 2.42494 14.0135 1.13333 14.2769V18.3C1.13333 18.6121 1.38734 18.8667 1.7 18.8667H5.66667C5.66667 18.5534 5.92011 18.3 6.23333 18.3C6.54655 18.3 6.8 18.5534 6.8 18.8667H22.1C22.4127 18.8667 22.6667 18.6121 22.6667 18.3V14.2769C21.3751 14.0135 20.4 12.868 20.4 11.5Z"
+                      fill="#CBD7E4"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_48_3992">
+                      <rect width="24" height="24" fill="white" />
+                    </clipPath>
+                  </defs>
+                </svg>
+                <span class="header_nav_text">訂購方案</span>
+              </a>
+            </li>
+            <li>
+              <a href="./record.html" class="header_nav_item active">
+                <svg
+                  class="header_icon"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M12 12.75C8.83 12.75 6.25 10.17 6.25 7C6.25 3.83 8.83 1.25 12 1.25C15.17 1.25 17.75 3.83 17.75 7C17.75 10.17 15.17 12.75 12 12.75ZM12 2.75C9.66 2.75 7.75 4.66 7.75 7C7.75 9.34 9.66 11.25 12 11.25C14.34 11.25 16.25 9.34 16.25 7C16.25 4.66 14.34 2.75 12 2.75Z"
+                    fill="#CBD7E4"
+                  />
+                  <path
+                    d="M20.5901 22.75C20.1801 22.75 19.8401 22.41 19.8401 22C19.8401 18.55 16.3202 15.75 12.0002 15.75C7.68015 15.75 4.16016 18.55 4.16016 22C4.16016 22.41 3.82016 22.75 3.41016 22.75C3.00016 22.75 2.66016 22.41 2.66016 22C2.66016 17.73 6.85015 14.25 12.0002 14.25C17.1502 14.25 21.3401 17.73 21.3401 22C21.3401 22.41 21.0001 22.75 20.5901 22.75Z"
+                    fill="#CBD7E4"
+                  />
+                </svg>
+                <span class="header_nav_text">會員資料</span>
+              </a>
+            </li>
+            <li>
+              <a class="header_nav_item">
+                <svg
+                  class="header_icon"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <g clip-path="url(#clip0_48_4014)">
+                    <path
+                      d="M11.9979 23.9959C8.79273 23.9959 5.77679 22.7492 3.5138 20.4821C1.2467 18.215 0 15.2032 0 11.9979C0 8.79273 1.2467 5.77679 3.5138 3.5138C5.7809 1.2467 8.79273 0 11.9979 0C12.5657 0 13.0266 0.460826 13.0266 1.02863C13.0266 1.59643 12.5657 2.05726 11.9979 2.05726C6.51329 2.05726 2.05315 6.5174 2.05315 12.0021C2.05315 17.4867 6.51329 21.9469 11.9979 21.9469C12.5657 21.9469 13.0266 22.4077 13.0266 22.9755C13.0266 23.5351 12.5657 23.9959 11.9979 23.9959Z"
+                      fill="#CBD7E4"
+                    />
+                    <path
+                      d="M18.8569 17.137C18.5936 17.137 18.3302 17.0382 18.1286 16.8366C17.7254 16.4334 17.7254 15.7833 18.1286 15.3801L20.4862 13.0225H9.25361C8.6858 13.0225 8.22498 12.5616 8.22498 11.9938C8.22498 11.426 8.6858 10.9652 9.25361 10.9652H20.4862L18.1286 8.60759C17.7254 8.20437 17.7254 7.55427 18.1286 7.15105C18.5319 6.74783 19.1819 6.74783 19.5852 7.15105L23.6997 11.2656C23.9013 11.4672 24 11.7305 24 11.9938C24 12.2572 23.9013 12.5205 23.6997 12.7221L19.5852 16.8366C19.3836 17.0382 19.1202 17.137 18.8569 17.137Z"
+                      fill="#CBD7E4"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_48_4014">
+                      <rect width="24" height="24" fill="white" />
+                    </clipPath>
+                  </defs>
+                </svg>
+                <span class="header_nav_text">登出</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <p class="header_greet">大支，您好！</p>
+      </div>
+    </header>
+
+    <main>
+      <div class="banner">
+        <div class="swiper-container banner_pic">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="banner_pic_item">
+                <img
+                  class="d-lg-block d-none"
+                  src="./public/img/banner-1.webp"
+                  alt=""
+                />
+                <img
+                  class="d-lg-none"
+                  src="./public/img/banner-1-m.webp"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="banner_pic_item">
+                <img
+                  class="d-lg-block d-none"
+                  src="./public/img/banner-2.webp"
+                  alt=""
+                />
+                <img
+                  class="d-lg-none"
+                  src="./public/img/banner-2-m.webp"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="banner_pic_item">
+                <img
+                  class="d-lg-block d-none"
+                  src="./public/img/banner-3.webp"
+                  alt=""
+                />
+                <img
+                  class="d-lg-none"
+                  src="./public/img/banner-3-m.webp"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-container banner_text">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="banner_text_item">
+                <div class="banner_text_title">
+                  <h1 class="container">
+                    科學的盡頭是玄學<br />讓威勝運彩挺你戰無不勝
+                  </h1>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="banner_text_item">
+                <div class="banner_text_title">
+                  <h1 class="container">
+                    掌握數據＋盤口分析<br />=專業團隊雙重把關
+                  </h1>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="banner_text_item">
+                <div class="banner_text_title">
+                  <h1 class="container">
+                    把投注運彩當作投資<br />穩定獲利 才是關鍵！
+                  </h1>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+
+      <div class="d-flex flex-wrap mainContent">
+        <div class="sidebar">
+          <div class="row">
+            <div class="col-lg-12 col-md-8">
+              <div class="sidebar_item sidebar_news section">
+                <h2 class="sidebar_news_title">威勝新聞</h2>
+                <div class="sidebar_news_main">
+                  <a href="./news-detail.html" class="sidebar_news_item">
+                    <div class="news-info">
+                      <p class="news-info_tag">威勝賽事</p>
+                      <p class="news-info_date">2025/06/28</p>
+                    </div>
+                    <h3 class="news-title">
+                      NBA》戴維斯重磅加盟湖戴維斯重磅加盟湖
+                    </h3>
+                  </a>
+                  <a href="./news-detail.html" class="sidebar_news_item">
+                    <div class="news-info">
+                      <p class="news-info_tag">威勝賽事</p>
+                      <p class="news-info_date">2025/06/28</p>
+                    </div>
+                    <h3 class="news-title">
+                      NBA》戴維斯重磅加盟湖戴維斯重磅加盟湖
+                    </h3>
+                  </a>
+                  <a href="./news-detail.html" class="sidebar_news_item">
+                    <div class="news-info">
+                      <p class="news-info_tag">威勝賽事</p>
+                      <p class="news-info_date">2025/06/28</p>
+                    </div>
+                    <h3 class="news-title">
+                      NBA》戴維斯重磅加盟湖戴維斯重磅加盟湖
+                    </h3>
+                  </a>
+                  <a href="./news-detail.html" class="sidebar_news_item">
+                    <div class="news-info">
+                      <p class="news-info_tag">威勝賽事</p>
+                      <p class="news-info_date">2025/06/28</p>
+                    </div>
+                    <h3 class="news-title">
+                      NBA》戴維斯重磅加盟湖戴維斯重磅加盟湖
+                    </h3>
+                  </a>
+                </div>
+                <a href="./news.html" class="btn-hasicon">
+                  <p class="btn-hasicon_text">看更多</p>
+                  <div class="btn-hasicon_icon">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 20 20"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M4.16671 10H15.8334"
+                        stroke="#AE101E"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M10 15.8333L15.8334 9.99996L10 4.16663"
+                        stroke="#AE101E"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="col-lg-12 col-md-4">
+              <div class="sidebar_item sidebar_qrcode section">
+                <img src="./public/img/qrcode.webp" alt="" />
+                <div class="sidebar_qrcode_text">
+                  <p class="qrcode-text_title">LINE ID</p>
+                  <p class="qrcode-text_content">money7778</p>
+                </div>
+              </div>
+              <a class="sidebar_ad">
+                <img src="./public/img/ad.webp" alt="" />
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="mainbar">
+          <div class="section section-product">
+            <h1 class="title">方案狀況</h1>
+            <div class="product">
+              <div class="product_item">
+                <div class="product_item_inner">
+                  <h2 class="product_title">美國職籃NBA</h2>
+                  <div class="product_remain">
+                    <p>剩餘</p>
+                    <p class="num">10</p>
+                    <p>場</p>
+                  </div>
+                </div>
+              </div>
+              <div class="product_item">
+                <div class="product_item_inner">
+                  <h2 class="product_title">美國職棒MLB</h2>
+                  <div class="product_remain">
+                    <p>剩餘</p>
+                    <p class="num">10</p>
+                    <p>場</p>
+                  </div>
+                </div>
+              </div>
+              <div class="product_item">
+                <div class="product_item_inner">
+                  <h2 class="product_title">美國職冰NHL</h2>
+                  <div class="product_remain">
+                    <p>剩餘</p>
+                    <p class="num">10</p>
+                    <p>場</p>
+                  </div>
+                </div>
+              </div>
+              <div class="product_item">
+                <div class="product_item_inner">
+                  <h2 class="product_title">亞洲職棒ASIA</h2>
+                  <div class="product_remain">
+                    <p>剩餘</p>
+                    <p class="num">10</p>
+                    <p>場</p>
+                  </div>
+                </div>
+              </div>
+              <div class="product_item">
+                <div class="product_item_inner">
+                  <h2 class="product_title">威勝重注單場</h2>
+                  <div class="product_remain">
+                    <p>剩餘</p>
+                    <p class="num">10</p>
+                    <p>場</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="section">
+            <h1 class="title">購買紀錄</h1>
+            <div class="record">
+              <div class="row">
+                <div class="col-lg-6">
+                  <div class="record_item">
+                      <div class="record_head">
+                        <div class="record_status notpay">未繳費</div>
+                        <p class="record_time">2025-03-26 07:30:58</p>
+                      </div>
+                      <h2 class="record_title">美國職籃NBA</h2>
+                      <div class="record_total">
+                        <p class="record_price">$3600</p>
+                        <p class="record_num">x2</p>
+                      </div>
+                    <ul class="record_info">
+                      <li>全家繳費</li>
+                      <li>md03ue023u0</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-lg-6">
+                  <div class="record_item">
+                      <div class="record_head">
+                        <div class="record_status notpay">未繳費</div>
+                        <p class="record_time">2025-03-26 07:30:58</p>
+                      </div>
+                      <h2 class="record_title">美國職籃NBA</h2>
+                      <div class="record_total">
+                        <p class="record_price">$3600</p>
+                        <p class="record_num">x2</p>
+                      </div>
+                    <ul class="record_info">
+                      <li>全家繳費</li>
+                      <li>md03ue023u0</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-lg-6">
+                  <div class="record_item">
+                      <div class="record_head">
+                        <div class="record_status notpay">未繳費</div>
+                        <p class="record_time">2025-03-26 07:30:58</p>
+                      </div>
+                      <h2 class="record_title">美國職籃NBA</h2>
+                      <div class="record_total">
+                        <p class="record_price">$3600</p>
+                        <p class="record_num">x2</p>
+                      </div>
+                    <ul class="record_info">
+                      <li>全家繳費</li>
+                      <li>md03ue023u0</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-lg-6">
+                  <div class="record_item">
+                      <div class="record_head">
+                        <div class="record_status paid">已繳費</div>
+                        <p class="record_time">2025-03-26 07:30:58</p>
+                      </div>
+                      <h2 class="record_title">美國職籃NBA</h2>
+                      <div class="record_total">
+                        <p class="record_price">$3600</p>
+                        <p class="record_num">x2</p>
+                      </div>
+                    <ul class="record_info">
+                      <li>全家繳費</li>
+                      <li>md03ue023u0</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      Copyright © 2018 威勝運彩分析網 all rights reserved.
+    </footer>
+
+    <div
+      class="modal fade modal-member"
+      id="modal-login"
+      tabindex="-1"
+      aria-labelledby="modal-loginLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-body">
+            <button class="modal-member_x" data-bs-dismiss="modal">
+              <img src="./public/img/x.svg" alt="" />
+            </button>
+            <h3 class="modal_title">登入</h3>
+            <div>
+              <div class="input-item">
+                <img
+                  class="input-item_icon"
+                  src="./public/img/mobile.svg"
+                  alt=""
+                />
+                <input
+                  class="input-item_main"
+                  type="number"
+                  placeholder="帳號"
+                />
+              </div>
+              <div class="input-item">
+                <img
+                  class="input-item_icon"
+                  src="./public/img/password.svg"
+                  alt=""
+                />
+                <input
+                  class="input-item_main"
+                  type="password"
+                  placeholder="密碼"
+                />
+              </div>
+            </div>
+            <div class="modal-member_btns">
+              <a href="./signup.html" class="btn-signup">註冊</a>
+              <button class="btn">登入</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade modal-qrcode"
+      id="modal-qrcode"
+      tabindex="-1"
+      aria-labelledby="modal-qrcodeLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <button class="modal-member_x" data-bs-dismiss="modal">
+            <img src="./public/img/x.svg" alt="" />
+          </button>
+          <img src="./public/img/qrcode.webp" alt="" />
+          <div class="modal-qrcode_text">
+            <p class="qrcode-text_title">LINE ID</p>
+            <p class="qrcode-text_content">money7778</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./public/js/jquery/jquery.min.js"></script>
+    <script src="./public/js/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="./public/js/aos/aos.js"></script>
+    <script src="./public/js/swiper/swiper-bundle.min.js"></script>
+    <script src="./public/js/common.js"></script>
+  </body>
+</html>
